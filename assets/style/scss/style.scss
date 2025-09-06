@@ -1,0 +1,39 @@
+$navbar-nav-item-height: 50px;
+$navbar-nav-item-active-color: #{var(--color-accent-color)};
+$navbar-nav-item-text-transform: capitalize;
+$navbar-nav-item-color: #{var(--color-defaut)};
+$navbar-nav-item-font-size: #{var(--text-xl)};
+$navbar-nav-item-font-family: #{var(--font-inter)};
+
+$base-heading-font-family: #{var(--font-nunito)};
+$base-heading-color: #{var(--color-heading)};
+$base-heading-font-weight: #{var(--font-weight-bold)};
+
+$global-font-family: #{var(--font-roboto)};
+$global-color: #212529;
+$container-max-width: 1320px;
+
+$subnav-pill-item-active-background: #{var(--color-accent-color)};
+$subnav-item-text-transform: capitalize;
+
+//$navbar-background: white;
+
+@import "../../../node_modules/uikit/src/scss/variables-theme.scss";
+@import "../../../node_modules/uikit/src/scss/mixins-theme.scss";
+
+@mixin hook-subnav(){
+  width: max-content;
+  background-color: color-mix(in srgb, var(--color-accent-color), transparent 96%);
+  margin-inline: auto !important;
+  border-radius: 50px;
+  padding: 6px;
+
+  li {
+    padding-left: 0;
+  }
+}
+@mixin hook-subnav-pill-item() {
+  border-radius : 50px;
+}
+
+@import "../../../node_modules/uikit/src/scss/uikit-theme";

@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+        content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>iLanding</title>
+    <link rel="stylesheet" href="assets/style/css/style.css">
+    <link rel="stylesheet" href="assets/style/scss/style.scss">
+    <script type="module" src="assets/js/index.js" defer></script>
+</head>
+
+<body>
+    <div class="app" uk-scrollspy="target: .uk-scrollspy; delay: 500">
+        <main class="uk-position-relative ">
+            <header class="header pt-4.5 uk-position-top"
+                uk-sticky="start:170; animation: uk-animation-slide-top; sel-target: .uk-navbar-container; cls-active: uk-navbar-sticky; cls-inactive: uk-navbar-transparent">
+                <nav class="uk-navbar-container  uk-navbar-transparent bg-transparent" uk-inverse="sel-active: .uk-navbar-transparent">
+                    <div class="uk-container">
+                        <div class="uk-border-pill uk-background-default uk-box-shadow-small px-6 py-2 "
+                            uk-navbar="mode: click">
+                            <div class="uk-navbar-left">
+                                <a class="uk-navbar-item uk-logo" href="#" aria-label="Back to Home">iLanding</a>
+                            </div>
+                            <div class="uk-navbar-center uk-text-capitalize uk-visible@l">
+                                <ul class="uk-navbar-nav">
+                                    <li class="uk-active">
+                                        <a href="#hero">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="">About</a>
+                                    </li>
+                                    <li>
+                                        <a href="">Features</a>
+                                    </li>
+                                    <li>
+                                        <a href="">Services</a>
+                                    </li>
+                                    <li>
+                                        <a href="">Pricing</a>
+                                    </li>
+                                    <li>
+                                        <a href="">Dropdown <span uk-navbar-parent-icon></span></a>
+                                        <div class="uk-navbar-dropdown">
+                                            <ul class="uk-nav uk-navbar-dropdown-nav">
+                                                <li class="uk-active">
+                                                    <a href="">Dropdown 1</a>
+                                                </li>
+                                                <li class="uk-parent">
+                                                    <a href="">Deep Dropdown <span uk-navbar-parent-icon></span></a>
+                                                    <div class="uk-navbar-dropdown uk-navbar-dropdown">
+                                                        <ul class="uk-nav-sub ">
+                                                            <li class="uk-active">
+                                                                <a href="">Deep Dropdown 1</a>
+                                                            </li>
+                                                            <li class="">
+                                                                <a href="">Deep Dropdown 2</a>
+                                                            </li>
+                                                            <li class="">
+                                                                <a href="">Deep Dropdown 3</a>
+                                                            </li>
+                                                            <li class="">
+                                                                <a href="">Deep Dropdown 4</a>
+                                                            </li>
+                                                            <li class="">
+                                                                <a href="">Deep Dropdown 5</a>
+                                                            </li>
+                                                        </ul>
+                                                    </div>
+                                                </li>
+                                                <li class="">
+                                                    <a href="">Dropdown 2</a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="">Dropdown 3</a>
+                                                </li>
+                                                <li class="">
+                                                    <a href="">Dropdown 4</a>
+                                                </li>
+
+                                            </ul>
+                                        </div>
+                                    </li>
+                                    <li class="">
+                                        <a href="">Contact</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <div class="uk-navbar-right">
+                                <div class="uk-navbar-item">
+                                    <button
+                                        class="uk-button uk-button-small uk-button-primary uk-border-pill uk-text-capitalize ">Get
+                                        Started</button>
+                                </div>
+                                <div class="uk-navbar-item uk-hidden@l">
+                                    <a href="" class="uk-navbar-toggle" uk-navbar-toggle-icon></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </nav>
+            </header>
+            <section class="hero uk-section transition-transform transition-opacity">
+                <div uk-height-placeholder="!.uk-position-relative .header"></div>
+                <div class="uk-container">
+                    <div class="uk-child-width-1-2@m uk-grid-small" uk-grid>
+                        <div class="" uk-scrollspy-class="uk-animation-slide-bottom">
+                            <div
+                                class="hero-left uk-flex uk-flex-column uk-flex-middle uk-text-center uk-flex-top@l uk-text-left@m">
+                                <div
+                                    class="uk-border-pill font-medium bg-accent-color/10 text-accent-color uk-flex uk-flex-middle uk-width-max-content space-x-2 p-2">
+                                    <span uk-icon="cog" class="text-accent-color"></span>
+                                    <span>Working for your success</span>
+                                </div>
+                                <div class="uk-margin">
+                                    <h1 class="text-4xl lg:text-[50px]/14 font-bold font-nunito text-heading">Maecenas
+                                        Vitae <br />
+                                        Consectetuer Led<br />
+                                        <span class="text-accent-color">Vestibulum Ante</span>
+                                    </h1>
+                                    <p class="text-lg">
+                                        Lorem ipsum dolor sit amet, consectetur adipisicing elit. Eos facilis illo,
+                                        impedit in i officia quasi qui quod sampora vero.
+                                    </p>
+                                </div>
+                                <div class="">
+                                    <div class="uk-flex uk-flex-left@m uk-flex-middle space-x-3">
+                                        <button
+                                            class="uk-button-primary uk-border-pill uk-button bg-accent-color uk-text-capitalize">Get
+                                            Started</button>
+                                        <div uk-lightbox="video-autoplay:true">
+                                            <a data-attrs="width:960; height:500"
+                                                href="https://www.youtube.com/watch?v=c2pz2mlSfXA"
+                                                class="flex space-x-1.5 items-center uk-link-reset hover:text-accent-color transition-all"><span
+                                                    uk-icon="play-circle"></span> <span>Play Video</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="">
+                            <div class="hero-right uk-margin uk-position-relative">
+                                <img class="" src="./assets/img/illustration-1.webp" alt="">
+                                <div
+                                    class="uk-tile uk-tile-default uk-box-shadow-small transition-all animate-wiggle will-change-transform uk-padding-small lg:absolute lg:bottom-2.5 lg:right-7.5 mx-auto mt-4 max-w-[300px] rounded-md lg:-mt-10">
+                                    <div class="flex -space-x-2 overflow-hidden">
+                                        <img class="inline-block size-8 rounded-full ring-2 ring-white"
+                                            src="assets/img/avatar-1.webp" alt="">
+                                        <img class="inline-block size-8 rounded-full ring-2 ring-white"
+                                            src="assets/img/avatar-2.webp" alt="">
+                                        <img class="inline-block size-8 rounded-full ring-2 ring-white"
+                                            src="assets/img/avatar-3.webp" alt="">
+                                        <img class="inline-block size-8 rounded-full ring-2 ring-white"
+                                            src="assets/img/avatar-4.webp" alt="">
+                                        <img class="inline-block size-8 rounded-full ring-2 ring-white"
+                                            src="assets/img/avatar-5.webp" alt="">
+                                        <a class="flex  size-8 text-base font-medium items-center justify-center rounded-full ring-2 ring-white bg-accent-color text-white  "
+                                            alt="">
+                                            12+
+                                        </a>
+                                    </div>
+                                    <p class="text-center">
+                                        12,000+ Lorem ipsum dolor sit amet, consectetur adipisicing elit
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="uk-tile uk-padding uk-tile-default rounded-[20px] uk-box-shadow-small mt-12 uk-scrollspy"
+                        uk-scrollspy-class="uk-animation-slide-bottom-medium">
+                        <div class="uk-child-width-1-2@s uk-child-width-1-3@m uk-child-width-1-4@l" uk-grid>
+                            <div class="">
+                                <div class="uk-flex uk-flex-middle gap-4 group">
+                                    <div
+                                        class="stat-icon icon-deco">
+                                        <i class="icon-[bi--trophy] "></i>
+                                    </div>
+                                    <div class="stat-content grow">
+                                        <h4 class="m-1 font-semibold text-heading font-nunito">3x Won Awards</h4>
+                                        <p class="m-0 font-normal opacity-60">Vestibulum ante ipsum</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="">
+                                <div class="uk-flex uk-flex-middle gap-4 group">
+                                    <div
+                                        class="stat-icon icon-deco">
+                                        <i class="icon-[bi--briefcase] "></i>
+                                    </div>
+                                    <div class="stat-content grow">
+                                        <h4 class="m-1 font-semibold text-heading font-nunito">6.5k Faucibus</h4>
+                                        <p class="m-0 font-normal opacity-60">Nullam quis ante</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="">
+                                <div class="uk-flex uk-flex-middle gap-4 group">
+                                    <div
+                                        class="stat-icon icon-deco">
+                                        <i class="icon-[bi--graph-up] "></i>
+                                    </div>
+                                    <div class="stat-content grow">
+                                        <h4 class="m-1 font-semibold text-heading font-nunito">80k Mauris</h4>
+                                        <p class="m-0 font-normal opacity-60">Vestibulum ante ipsum</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="">
+                                <div class="uk-flex uk-flex-middle gap-4 group">
+                                    <div
+                                        class="stat-icon icon-deco">
+                                        <i class="icon-[bi--award] "></i>
+                                    </div>
+                                    <div class="stat-content grow">
+                                        <h4 class="m-1 font-semibold text-heading font-nunito">3x Won Awards</h4>
+                                        <p class="m-0 font-normal opacity-60">Vestibulum ante ipsum</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="about-us uk-section">
+                <div class="uk-container">
+                    <div class="uk-child-width-1-2@l uk-grid-large" uk-grid>
+                        <div class="uk-scrollspy" uk-scrollspy-class="uk-animation-slide-bottom-medium">
+                            <span class="text-accent-color font-semibold mb-4 inline-block uppercase">More About
+                                us</span>
+                            <h2 class="mb-4 mt-0">Voluptas enim suscipit temporibus</h2>
+                            <p>
+                                <span>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore iusto
+                                    laudantium molestias nemo neque nostrum officia perferendis provident quisquam
+                                    saepe. Amet distinctio doloribus eos est non obcaecati omnis reprehenderit
+                                    voluptatem!</span>
+                            </p>
+                            <div class="uk-child-width-1-2@s uk-grid-collapse" uk-grid>
+                                <div class="">
+                                    <ul
+                                        class=" [&>li>i]:text-accent-color uk-list *:mb-4 *:flex *:items-center *:gap-3">
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Lorem ipsum dolor sit amet.
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Consectetur adipisicing elit.
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Aliquid amet dolorem libero.
+                                        </li>
+
+                                    </ul>
+                                </div>
+                                <div class="">
+                                    <ul
+                                        class=" [&>li>i]:text-accent-color uk-list *:mb-4 *:flex *:items-center *:gap-3">
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Lorem ipsum dolor sit amet.
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Consectetur adipisicing elit.
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check-circle-fill]"></i>
+                                            Aliquid amet dolorem libero.
+                                        </li>
+
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="uk-child-width-1-2@m uk-grid-small" uk-grid>
+                                <div class="flex items-center gap-4">
+                                    <div class="inline-block size-16 rounded-full overflow-hidden">
+                                        <img src="/assets/img/avatar-1.webp" alt="">
+                                    </div>
+                                    <div class="mt-2">
+                                        <h4 class="font-semibold m-0">Mario Smith</h4>
+                                        <p class="text-accent-color m-0">CEO & Founder</p>
+                                    </div>
+                                </div>
+                                <div class="">
+                                    <div
+                                        class="uk-tile uk-tile-default uk-padding-small flex items-center gap-3 rounded-lg uk-box-shadow-small">
+                                        <div class="">
+                                            <i class="icon-[bi--telephone-fill] text-accent-color"></i>
+                                        </div>
+                                        <div class="">
+                                            <p class="m-0">Call us anytime</p>
+                                            <p class="m-0 font-bold">+1 (234) 567-890</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="uk-scrollspy" uk-scrollspy-class="uk-animation-scale-down">
+                            <div class="relative flex flex-col max-lg:gap-8">
+                                <div class="max-lg:flex max-lg:flex-col max-lg:gap-4">
+                                <img  src="/assets/img/about-5.webp" alt="" class="rounded-xl">
+                                <img src="/assets/img/about-2.webp" alt="" class="rounded-2xl lg:absolute max-lg:w-full max-lg:mx-auto max-lg:my-0 lg:top-[20%] 
+                                lg:w-[45%] lg:-left-[10%] border-8 border-white">
+                            </div>
+                            <div uk-toggle="cls: uk-position-bottom-right uk-position-medium; mode: media; media: @l"
+                            class=" experience-floating uk-tile uk-tile-primary uk-padding-small w-4/5 text-center max-lg:mx-auto lg:w-max animate-wiggle text-white rounded-lg leading-2">
+                                 <h3 class="text-[2.5rem] m-0">15+  <span class="text-base inline-block ml-1">Years</span></h3>
+                                 <p class="mt-2 m-0 text-sm">Of experience in business service</p>
+                            </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="uk-section feature" uk-scrollspy="target: .uk-scrollspy; cls:uk-animation-slide-bottom ; delay: 500; margin: 20px">
+                <div class="uk-container">
+                    <h2 class="text-center heading-deco after:m-auto relative uk-scrollspy">Features</h2>
+                    <p class="m-0 text-center uk-scrollspy">Lorem ipsum dolor sit amet consectetur adipisicing elit. ?</p>
+                    <div class="uk-margin">
+                        <ul class="uk-subnav uk-subnav-pill uk-margin uk-scrollspy gap-4 [&>li>a]:duration-300" uk-switcher="animation: uk-animation-fade" >
+                            <li class="uk-active"><a href="#">Modosit</a></li>
+                            <li><a href="#">Praesenti</a></li>
+                            <li><a href="#">Explicat</a></li>
+                        </ul>
+                        <div class="uk-switcher uk-margin uk-scrollspy">
+                            <div class="uk-child-width-1-2@m uk-flex-middle" uk-grid>
+                                <div class="">
+                                    <img src="assets/img/features-illustration-1.webp" alt="">
+                                </div>
+                                <div class="uk-flex-first@m">
+                                    <h3 class="text-[32px] relative heading-deco">Voluptatem dignissimos provident</h3>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum error ex incidunt nihil officiis repellat reprehenderit soluta vel! Accusamus aperiam blanditiis ex facilis ipsa iure laudantium optio quis, reprehenderit tempora?</p>
+                                    <ul class="uk-list uk-list-large">
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+
+                            </div>
+                            <div class="uk-child-width-1-2@m uk-flex-middle" uk-grid>
+                                <div class="">
+                                    <img src="assets/img/features-illustration-2.webp" alt="">
+                                </div>
+                                <div class="uk-flex-first@m">
+                                    <h3 class="text-[32px] relative heading-deco">Neque exercitationem debitis</h3>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum error ex incidunt nihil officiis repellat reprehenderit soluta vel! Accusamus aperiam blanditiis ex facilis ipsa iure laudantium optio quis, reprehenderit tempora?</p>
+                                    <ul class="uk-list uk-list-large">
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="uk-child-width-1-2@m uk-flex-middle" uk-grid>
+                                <div class="">
+                                    <img src="assets/img/features-illustration-3.webp" alt="">
+                                </div>
+                                <div class="uk-flex-first@m">
+                                    <h3 class="text-[32px] relative heading-deco">Voluptatibus commodi accusamu</h3>
+                                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum error ex incidunt nihil officiis repellat reprehenderit soluta vel! Accusamus aperiam blanditiis ex facilis ipsa iure laudantium optio quis, reprehenderit tempora?</p>
+                                    <ul class="uk-list uk-list-large">
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Duis aute irure dolor in reprehenderit in voluptate velit.</span>
+                                        </li>
+                                        <li>
+                                            <i class="icon-[bi--check2-all] text-accent-color align-middle mr-1.5"></i>
+                                            <span>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section class="uk-section feature-cards uk-padding-remove-top">
+                <div class="uk-container">
+                    <div class="uk-child-width-1-4@l uk-child-width-1-2@s uk-grid-medium" uk-scrollspy="target: > div > div.uk-card; cls: uk-animation-scale-up; delay:500; margin:100px" uk-grid>
+                        <div class="">
+                            <div class="uk-card uk-card-default uk-card-body bg-card-orange uk-card-small rounded-xl">
+                                <i class="icon-[bi--award] text-orange-300 text-3xl inline-block leading-0 mb-5" ></i>
+                                <h4 class="m-0">Corporis coluptates</h4>
+                                <p class="mt-[10px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias aliquid, culpa distinctio ducimus, enim eos ex excepturi illo.</p>
+                            </div>
+                        </div>
+                        <div class="">
+                            <div class="uk-card uk-card-default uk-card-body rounded-lg bg-card-blue uk-card-small">
+                                <i class="icon-[bi--patch-check] text-blue-400 text-3xl inline-block leading-0 mb-5" ></i>
+                                <h4 class="m-0">Explicabo consectetur</h4>
+                                <p class="mt-[10px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias aliquid, culpa distinctio ducimus, enim eos ex excepturi illo.</p>
+                            </div>
+                        </div>
+                        <div class="">
+                            <div class="uk-card uk-card-default uk-card-body rounded-lg bg-card-green uk-card-small">
+                                <i class="icon-[bi--sunrise] text-green-400 text-3xl inline-block leading-0 mb-5" ></i>
+                                <h4 class="m-0">Ullamco laboris</h4>
+                                <p class="mt-[10px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias aliquid, culpa distinctio ducimus, enim eos ex excepturi illo.</p>
+                            </div>
+                        </div>
+                        <div class="">
+                            <div class="uk-card uk-card-default uk-card-body rounded-lg bg-card-red uk-card-small">
+                                <i class="icon-[bi--shield-check] text-red-400 text-3xl inline-block leading-0 mb-5" ></i>
+                                <h4 class="m-0">Ullamco laboris</h4>
+                                <p class="mt-[10px]">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Alias aliquid, culpa distinctio ducimus, enim eos ex excepturi illo.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+            <section class="uk-section uk-section-large">
+                <div class="uk-container">
+                    <div class="uk-child-width-1-3@m uk-flex-middle uk-grid-small" uk-grid>
+                        <div class="left-side">
+                            <div class="items" uk-grid uk-scrollspy="target: > div; cls: uk-animation-slide-left; delay: 500">
+                                <div class="item uk-flex uk-flex-middle uk-flex-right@m uk-flex-center uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--display]"></i>
+                                    </div>
+                                    <div class="content uk-text-right@m uk-text-center uk-flex-first@m">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl">Use On any device</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                                <div class="item uk-flex uk-flex-middle uk-flex-right@m uk-flex-middle uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--feather]"></i>
+                                    </div>
+                                    <div class="content uk-text-right@m uk-text-center uk-flex-first@m">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl">Feather Icons</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                                <div class="item uk-flex uk-flex-middle uk-flex-right@m uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--eye]"></i>
+                                    </div>
+                                    <div class="content uk-text-right@m uk-text-center uk-flex-first@m">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl">Retina Ready</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="middle-side uk-transform-origin-bottom-center"  uk-scrollspy="cls:uk-animation-scale-up; margin: 50px; delay: 300">
+                            <div class="text-center py-7.5 relative " >
+                                <img src="/assets/img/phone-app-screen.webp" alt="Phone Mockup" class="max-w-75 h-auto drop-shadow-[0_5px_15px_rgba(0,0,0,0.1)] mx-auto">
+                            </div>
+                        </div>
+                        <div class="rigth-side">
+                            <div class="items" uk-grid uk-scrollspy="target: > div; cls: uk-animation-slide-right; delay: 500; repeat: true">
+                                <div class="item uk-flex uk-flex-middle uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--code-square]"></i>
+                                    </div>
+                                    <div class="content uk-text-left@m uk-text-center">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl ">W3c Valid Code</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                                <div class="item uk-flex uk-flex-middle uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--phone]"></i>
+                                    </div>
+                                    <div class="content uk-text-left@m uk-text-center">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl">Fully Responsive</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                                <div class="item uk-flex uk-flex-middle uk-flex-column uk-flex-row@m gap-6">
+                                    <div class="shrink-0 icon-deco">
+                                        <i class="icon-[bi--browser-chrome]"></i>
+                                    </div>
+                                    <div class="content uk-text-left@m uk-text-center">
+                                        <h3 class="capitalize mb-2.5 font-semibold text-xl">Browser Compatibility</h3>
+                                        <p class="m-0">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab alias ert minus nam nemo nrit vitae voluptates.</p>
+                                    </div>
+                                    
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

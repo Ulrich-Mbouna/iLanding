@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+@import "tailwindcss" important;
+@import "uikit/src/scss/variables-theme.scss";
+@plugin "@iconify/tailwind4" {
+    scale: 1.5;
+}
+@theme static{
+
+    --breakpoint-sm: var();
+    --color-accent-color: #0d83fd;
+    --font-nunito: "Nunito", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-inter: "Inter", sans-serif;
+    --color-defaut: #212529;
+    --color-heading: #2d465e;
+    --color-card-orange: #fff3e2;
+    --color-card-blue: #deedfd;
+    --color-card-green: #d5f1e4;
+    --color-card-red : #fdeded;
+    --default-font-family: var(--font-roboto);
+
+    --animate-wiggle: wiggle 3s ease-in-out infinite;
+
+    @keyframes wiggle {
+        0%, 100% {
+            transform: translateY(0) ;
+        }
+        50% {
+            transform: translateY(-10px);
+        }
+    }
+}
+.hero {
+    position: relative;
+    background: linear-gradient(135deg,
+    color-mix(in srgb, var(--color-accent-color), transparent 95%) 50%,
+    color-mix(in srgb, var(--color-accent-color), transparent 98%) 25%, transparent 50%);
+    overflow: clip;
+
+    &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        background: radial-gradient(circle at 90% 10%, color-mix(in srgb, var(--color-accent-color), transparent 92%), transparent 40%);
+    }
+}
+main {
+    container-name: main;
+    container-type: inline-size;
+}
+
+.heading-deco {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    &::after {
+        content: "";
+        position: absolute;
+        display: block;
+        width: 50px;
+        height: 3px;
+        background-color: var(--color-accent-color);
+        border-radius: 2px;
+        /*margin: auto;*/
+        left: 0;
+        right: 0;
+        bottom: 0;
+    }
+}
+.icon-deco {
+    @apply text-accent-color transition-all group-hover:bg-accent-color group-hover:text-white flex items-center justify-center bg-accent-color/8 rounded-full size-16 shrink-0
+}
